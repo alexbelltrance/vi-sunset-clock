@@ -8,7 +8,7 @@ A desktop clock for Windows: a sunset sky and palm silhouettes right inside the 
 
 ### [⬇ Download VI-Sunset-Clock-Mini.zip](https://github.com/alexbelltrance/vi-sunset-clock/releases/latest/download/VI-Sunset-Clock-Mini.zip)
 
-The file downloads at once — no account needed.
+The file downloads at once — no account needed. News and the same file are also in the Telegram channel: https://t.me/visunsetclock
 
 Mini has:
 
@@ -77,7 +77,7 @@ Mini is free for personal use. You may share the original, unchanged archive wit
 
 ### [⬇ Скачать VI-Sunset-Clock-Mini.zip](https://github.com/alexbelltrance/vi-sunset-clock/releases/latest/download/VI-Sunset-Clock-Mini.zip)
 
-Файл скачивается сразу, регистрация не нужна.
+Файл скачивается сразу, регистрация не нужна. Новости и этот же файл — в Telegram-канале: https://t.me/visunsetclock
 
 В Mini:
 
