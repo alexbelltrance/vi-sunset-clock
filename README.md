@@ -43,17 +43,25 @@ Needs Windows 10 or 11 and Rainmeter 4.5 or later.
 
 Each step installs over the previous one and keeps your settings.
 
+| Buy | Price |
+|---|---|
+| [Lite](https://app.lava.top/products/a56ac92e-bfe7-46bd-b7a6-3e86ec331fc4) | €5.00 |
+| [Full version](https://app.lava.top/products/f635e9ce-daaf-4e94-bc88-4b68b9bc5212) (over Lite) | €5.49 |
+| [New Year theme](https://app.lava.top/products/413a2316-f74f-4731-860d-0ff53560ca7d) | €5.00 |
+| [Tektur font](https://app.lava.top/products/6795fb3b-d783-445b-aaad-6bfa95027944) | €5.00 |
+| [🎄 New Year bundle — the full clock and the theme in one installer](https://app.lava.top/products/0c8fffe8-acbd-4d03-a1b5-936da8323f66), until January 14 | €8.99 |
+
 ## Lite
 
 The base clock without the limits of Mini: 30 languages, 7 display modes, optional seconds, 12 or 24 hours, 9 screen positions and a size slider.
 
-**Where to get it:** the shop page opens soon — the link will be here.
+**Get it:** [⬇ VI Sunset Clock Lite — €5.00](https://app.lava.top/products/a56ac92e-bfe7-46bd-b7a6-3e86ec331fc4) on Lava.top (prices in €, $ and ₽).
 
 ## Full version
 
 A mod that installs over Lite and unlocks everything: pollen around the clock that moves to your music, 7 solid digit colours, a set for light wallpapers, 4 layouts, 3 animations, separate sizes for the time, the weekday and the date, 8 wallpapers up to 4K, and support for font and theme mods.
 
-**Where to get it:** the shop page opens soon — the link will be here.
+**Get it:** [⬇ Full version — €5.49](https://app.lava.top/products/f635e9ce-daaf-4e94-bc88-4b68b9bc5212) on Lava.top (prices in €, $ and ₽). Lite must be installed first.
 
 ## License
 
@@ -104,7 +112,13 @@ Mini is free for personal use. You may share the original, unchanged archive wit
 
 Каждая ступень ставится поверх предыдущей, настройки сохраняются.
 
-**Где взять Lite и полную версию:** страница магазина скоро откроется — ссылки появятся в разделах [Lite](#lite) и [Full version](#full-version) выше.
+**Где купить** (на Lava.top, цены в ₽, € и $):
+
+- [Lite](https://app.lava.top/products/a56ac92e-bfe7-46bd-b7a6-3e86ec331fc4) — 5 € / 459 ₽
+- [Полная версия](https://app.lava.top/products/f635e9ce-daaf-4e94-bc88-4b68b9bc5212) — мод поверх Lite, 5,49 € / 499 ₽
+- [Тема «Новый год»](https://app.lava.top/products/413a2316-f74f-4731-860d-0ff53560ca7d) — 5 € / 459 ₽
+- [Шрифт Tektur](https://app.lava.top/products/6795fb3b-d783-445b-aaad-6bfa95027944) — 5 € / 459 ₽
+- [🎄 Новогодний набор](https://app.lava.top/products/0c8fffe8-acbd-4d03-a1b5-936da8323f66) — полные часы и тема одним установщиком, до 14 января, 8,99 € / 819 ₽
 
 ## Лицензия
 
