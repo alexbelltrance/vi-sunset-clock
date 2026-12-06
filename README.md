@@ -28,7 +28,7 @@ Mini has:
 
 The clock appears in the middle of the screen. Double-click it to open the settings. Every step with pictures is in the guide inside the archive.
 
-Needs Windows 10 or 11 and Rainmeter 4.5 or later.
+Needs Windows 10 or 11 and Rainmeter 4.5.17 or later.
 
 ## Editions
 
@@ -99,7 +99,7 @@ Mini is free for personal use. You may share the original, unchanged archive wit
 
 Часы появятся в центре экрана. Двойной клик по ним открывает настройки. Каждый шаг с картинками — в инструкции внутри архива.
 
-Нужны Windows 10 или 11 и Rainmeter 4.5 или новее.
+Нужны Windows 10 или 11 и Rainmeter 4.5.17 или новее.
 
 ## Версии
 
