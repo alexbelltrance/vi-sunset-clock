@@ -39,7 +39,7 @@ Needs Windows 10 or 11 and Rainmeter 4.5 or later.
 | **Mini** (free) | time, weekday, date · 3 languages · 3 positions |
 | **Lite** | 30 languages · 7 display modes · 12 or 24 hours · 9 positions · size |
 | **Full version** (a mod over Lite) | pollen that dances to music · 7 digit colours · a set for light wallpapers · 4 layouts · 3 animations · 8 wallpapers up to 4K |
-| **Mods** (for the full version) | New Year theme · Tektur font |
+| **Mods** (for the full version) | New Year theme · Valentine theme · Tektur font |
 
 Each step installs over the previous one and keeps your settings.
 
@@ -49,7 +49,9 @@ Each step installs over the previous one and keeps your settings.
 | [Full version](https://app.lava.top/products/f635e9ce-daaf-4e94-bc88-4b68b9bc5212) (over Lite) | €5.49 |
 | [New Year theme](https://app.lava.top/products/413a2316-f74f-4731-860d-0ff53560ca7d) | €5.00 |
 | [Tektur font](https://app.lava.top/products/6795fb3b-d783-445b-aaad-6bfa95027944) | €5.00 |
+| [💘 Valentine theme](https://app.lava.top/products/249fa152-7706-488e-a120-abd6600739a1) | €5.00 |
 | [🎄 New Year bundle — the full clock and the theme in one installer](https://app.lava.top/products/0c8fffe8-acbd-4d03-a1b5-936da8323f66), until January 14 | €8.99 |
+| [💘 Valentine bundle — the full clock and the Valentine theme in one installer](https://app.lava.top/products/b81c215b-a0b0-49a0-b526-eb83e3d4e63c), until February 15 | €8.99 |
 
 ## Lite
 
@@ -108,7 +110,7 @@ Mini is free for personal use. You may share the original, unchanged archive wit
 | **Mini** (бесплатно) | время, день, дата · 3 языка · 3 положения |
 | **Lite** | 30 языков · 7 вариантов показа · 12 или 24 часа · 9 положений · размер |
 | **Полная версия** (мод поверх Lite) | пыльца под музыку · 7 цветов цифр · набор для светлых обоев · 4 компоновки · 3 анимации · 8 обоев до 4K |
-| **Моды** (к полной версии) | тема «Новый год» · шрифт Tektur |
+| **Моды** (к полной версии) | тема «Новый год» · тема «Валентинка» · шрифт Tektur |
 
 Каждая ступень ставится поверх предыдущей, настройки сохраняются.
 
@@ -118,7 +120,9 @@ Mini is free for personal use. You may share the original, unchanged archive wit
 - [Полная версия](https://app.lava.top/products/f635e9ce-daaf-4e94-bc88-4b68b9bc5212) — мод поверх Lite, 5,49 € / 499 ₽
 - [Тема «Новый год»](https://app.lava.top/products/413a2316-f74f-4731-860d-0ff53560ca7d) — 5 € / 459 ₽
 - [Шрифт Tektur](https://app.lava.top/products/6795fb3b-d783-445b-aaad-6bfa95027944) — 5 € / 459 ₽
+- [💘 Тема «Валентинка»](https://app.lava.top/products/249fa152-7706-488e-a120-abd6600739a1) — 5 € / 459 ₽
 - [🎄 Новогодний набор](https://app.lava.top/products/0c8fffe8-acbd-4d03-a1b5-936da8323f66) — полные часы и тема одним установщиком, до 14 января, 8,99 € / 819 ₽
+- [💘 Валентинский набор](https://app.lava.top/products/b81c215b-a0b0-49a0-b526-eb83e3d4e63c) — полные часы и тема «Валентинка» одним установщиком, до 15 февраля, 8,99 € / 819 ₽
 
 ## Лицензия
 
